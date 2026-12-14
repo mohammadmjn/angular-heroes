@@ -9,6 +9,9 @@
     "test:ci": "ng test --watch=false --browsers=ChromeHeadless"
   },
   "private": true,
+  "engines": {
+    "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
+  },
   "dependencies": {
     "@angular/animations": "^21.2.27",
     "@angular/common": "^21.2.27",
@@ -38,6 +41,20 @@
     "typescript": "~5.9.3"
   },
   "overrides": {
-    "tar": "^8.1.8"
+    "tar": "^8.1.8",
+    "css-what": "^8.1.0",
+    "glob": "^14.0.9",
+    "minimatch": "^11.0.13",
+    "rimraf": "^6.1.5",
+    "ignore-walk": "^9.0.1",
+    "npm-packlist": "^11.3.2",
+    "pacote": "^22.0.2",
+    "sigstore": "^5.0.2",
+    "@sigstore/tuf": "^5.0.2",
+    "tuf-js": "^6.0.3",
+    "@tufjs/models": "^5.0.3",
+    "beasties": {
+      "css-select": "^7.0.0"
+    }
   }
 }
