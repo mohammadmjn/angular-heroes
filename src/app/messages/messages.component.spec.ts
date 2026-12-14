@@ -1,6 +1,7 @@
 import { waitForAsync, ComponentFixture, TestBed } from '@angular/core/testing';
 
 import { MessagesComponent } from './messages.component';
+import { AppTestingModule } from '../app-testing.module';
 
 describe('MessagesComponent', () => {
   let component: MessagesComponent;
@@ -8,7 +9,7 @@ describe('MessagesComponent', () => {
 
   beforeEach(waitForAsync(() => {
     TestBed.configureTestingModule({
-      declarations: [ MessagesComponent ]
+      imports: [AppTestingModule]
     })
     .compileComponents();
   }));
