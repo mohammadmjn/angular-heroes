@@ -1,23 +1,41 @@
-# AngularTourOfHeroes
+# Angular Tour of Heroes
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 10.0.2.
+This project uses Angular 21 and the Angular CLI application builder.
 
-## Development server
+## Prerequisites
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The app will automatically reload if you change any of the source files.
+Use a Node.js version supported by this project: 22.22.2 or newer in the 22.x line, 24.15.0 or newer in the 24.x line, or 26.0.0 or newer.
 
-## Code scaffolding
+## Install dependencies
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+```bash
+npm ci
+```
+
+## Run the development server
+
+```bash
+npm start
+```
+
+Open <http://localhost:4200/>. The app reloads when source files change.
 
 ## Build
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory. Use the `--prod` flag for a production build.
+```bash
+npm run build
+```
 
-## Running unit tests
+For a production build, run `npm run build -- --configuration production`. Build output is written to `dist/`.
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+## Run unit tests
 
-## Running end-to-end tests
+```bash
+npm test
+```
 
-Run `ng e2e` to execute the end-to-end tests via [Protractor](http://www.protractortest.org/).
+Tests run with Vitest and jsdom. In CI, use `npm run test:ci` to run once without watch mode.
+
+## Continuous integration
+
+GitHub Actions runs `npm ci`, `npm audit`, `npm run build`, and the unit tests for pull requests and pushes to `master`.
