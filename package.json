@@ -6,9 +6,12 @@
     "start": "ng serve",
     "build": "ng build",
     "test": "ng test",
-    "test:ci": "ng test --watch=false --browsers=ChromeHeadless"
+    "test:ci": "ng test --watch=false"
   },
   "private": true,
+  "engines": {
+    "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
+  },
   "dependencies": {
     "@angular/animations": "^21.2.27",
     "@angular/common": "^21.2.27",
@@ -27,17 +30,26 @@
     "@angular/build": "^21.2.33",
     "@angular/cli": "^21.2.33",
     "@angular/compiler-cli": "^21.2.27",
-    "@types/jasmine": "^5.1.9",
     "@types/node": "^22.15.30",
-    "jasmine-core": "^5.9.0",
-    "karma": "^6.4.4",
-    "karma-chrome-launcher": "^3.2.0",
-    "karma-coverage": "^2.2.1",
-    "karma-jasmine": "^5.1.0",
-    "karma-jasmine-html-reporter": "^2.1.0",
-    "typescript": "~5.9.3"
+    "jsdom": "^28.1.0",
+    "typescript": "~5.9.3",
+    "vitest": "^4.1.12"
   },
   "overrides": {
-    "tar": "^8.1.8"
+    "tar": "^8.1.8",
+    "css-what": "^8.1.0",
+    "glob": "^14.0.9",
+    "minimatch": "^11.0.13",
+    "rimraf": "^6.1.5",
+    "ignore-walk": "^9.0.1",
+    "npm-packlist": "^11.3.2",
+    "pacote": "^22.0.2",
+    "sigstore": "^5.0.2",
+    "@sigstore/tuf": "^5.0.2",
+    "tuf-js": "^6.0.3",
+    "@tufjs/models": "^5.0.3",
+    "beasties": {
+      "css-select": "^7.0.0"
+    }
   }
 }
