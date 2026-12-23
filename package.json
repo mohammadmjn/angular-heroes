@@ -27,7 +27,7 @@
     "zone.js": "^0.16.0"
   },
   "devDependencies": {
-    "@angular/build": "^21.2.33",
+    "@angular/build": "^22.3.2",
     "@angular/cli": "^21.2.33",
     "@angular/compiler-cli": "^21.2.27",
     "@types/node": "^22.15.30",
