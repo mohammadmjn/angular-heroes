@@ -13,7 +13,7 @@ import { HeroService } from "../hero.service";
 })
 export class HeroDetailComponent implements OnInit {
 
-  @Input() hero: Hero;
+  @Input() hero!: Hero;
 
   constructor(
     private route: ActivatedRoute,
@@ -26,7 +26,7 @@ export class HeroDetailComponent implements OnInit {
   }
 
   getHero(): void {
-    const id = +this.route.snapshot.paramMap.get('id');
+    const id = Number(this.route.snapshot.paramMap.get('id') ?? 0);
     this.heroService.getHero(id)
       .subscribe(subs_hero => this.hero = subs_hero)
   }
